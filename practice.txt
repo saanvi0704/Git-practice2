@@ -24,6 +24,8 @@ elif choice == 4:
         print("Result:", num1 / num2)
     else:
         print("Cannot divide by zero!")
+elif choice==5:
+     print("Result:",num1 % num2)
 
 else:
     print("Invalid choice!!!!")
