@@ -11,7 +11,8 @@ print("4.. Division")
 choice = int(input("Enter your choice (1-4): "))
 
 if choice == 1:
-    print("num1+num2=", num1 + num2)
+
+    print("num1+num2:", num1 + num2)
 
 elif choice == 2:
     print("Result:", num1 - num2)
@@ -24,6 +25,8 @@ elif choice == 4:
         print("Result:", num1 / num2)
     else:
         print("Cannot divide by zero!")
+elif choice==5:
+     print("Result:",num1 % num2)
 
 else:
     print("Invalid choice!!!!")
